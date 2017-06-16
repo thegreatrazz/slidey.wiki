@@ -1,0 +1,3 @@
+Welcome to the slidey wiki!
+
+Advanced installation techniques coming soon...
